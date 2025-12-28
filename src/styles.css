@@ -1,1 +1,43 @@
-/* You can add global styles to this file, and also import other style files */
+.lightZone{
+    background-color: #e2e9fb;
+    color: #0b1435;
+}
+.lightZone h1{
+    border-bottom: solid 2px #0b1435;
+    font-size: 38px;
+}
+
+.darkZone {
+    background-color: #0b1435;
+    color: #e2e9fb;
+}
+.darkZone h1{
+    border-bottom: solid 2px #e2e9fb;
+    font-size: 38px;
+}
+
+.lightZone section section h1 {
+  border: none;
+  font-size: 20px;
+}
+
+/* 1. Définir la police */
+@font-face {
+  font-family: 'Sensation'; /* Nom arbitraire pour votre police */
+  src: url('/sansation/Sansation_Regular.ttf'), format('truetype'); /* Format moderne, plus performant */
+  font-style: normal;
+}
+
+header span{
+    font-size: 38px;
+    font-family: Sensation;
+}
+
+.container-fluid{
+    border: solid 2px #0b1435;
+}
+
+:root {
+  --bs-primary: #1c1c3a;    /* ta couleur dark */
+  --bs-secondary: #e4e4e4; /* ta couleur light */
+}
