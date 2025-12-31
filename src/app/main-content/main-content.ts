@@ -6,7 +6,7 @@ import { LightSection } from "../light-section/light-section";
   selector: 'main-content',
   imports: [DarkZone, LightSection],
   templateUrl: './main-content.html',
-  styleUrl: './main-content.css',
+  styleUrl: './main-content.scss',
 })
 export class MainContent {
 

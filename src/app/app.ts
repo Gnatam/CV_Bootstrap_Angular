@@ -7,7 +7,7 @@ import { MainContent } from "./main-content/main-content";
   selector: 'app-root',
   imports: [RouterOutlet, Entete, MainContent],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.scss'
 })
 export class App {
   protected readonly title = signal('cv_bootstrap');

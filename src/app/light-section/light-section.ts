@@ -4,7 +4,7 @@ import { Component } from '@angular/core';
   selector: 'lightSection',
   imports: [],
   templateUrl: './light-section.html',
-  styleUrl: './light-section.css',
+  styleUrl: './light-section.scss',
 })
 export class LightSection {
 

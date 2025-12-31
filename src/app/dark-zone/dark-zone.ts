@@ -4,7 +4,7 @@ import { Component } from '@angular/core';
   selector: 'darkzone-cv',
   imports: [],
   templateUrl: './dark-zone.html',
-  styleUrl: './dark-zone.css',
+  styleUrl: './dark-zone.scss',
 })
 export class DarkZone {
 

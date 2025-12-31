@@ -4,7 +4,7 @@ import { Component } from '@angular/core';
   selector: 'entete-cv',
   imports: [],
   templateUrl: './entete.html',
-  styleUrl: './entete.css',
+  styleUrl: './entete.scss',
 })
 export class Entete {
 
